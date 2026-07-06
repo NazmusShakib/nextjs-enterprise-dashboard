@@ -25,7 +25,7 @@
 		"@mui/material": "^5.18.0",
 		"@mui/material-nextjs": "^5.18.0",
 		"@mui/styled-engine": "^5.18.0",
-		"apexcharts": "^3.30.0",
+		"apexcharts": "^5.16.0",
 		"chroma-js": "2.1.2",
 		"next": "^16.2.4",
 		"prop-types": "15.7.2",
